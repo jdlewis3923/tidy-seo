@@ -1,0 +1,822 @@
+[
+  {
+    "slug": "biweekly-house-cleaning-pinecrest",
+    "priority": "P1",
+    "keyword": "biweekly house cleaning pinecrest",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": "Biweekly",
+    "pageType": "frequency-service-location",
+    "headline": "biweekly house cleaning in Pinecrest. handled.",
+    "subheadline": "Set it once. Your home stays clean every two weeks. Same Pro every visit.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning&plan=biweekly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "Recurring service. No rebooking.",
+      "Same vetted Pro every visit",
+      "Photo-verified completion",
+      "Pause, skip, or cancel anytime",
+      "One monthly bill"
+    ],
+    "localRelevance": "Built for busy Pinecrest households running on school schedules, commutes, and weekend plans. Two-week cadence keeps the house under control without taking a Saturday.",
+    "whyTidyHere": "Pinecrest 33156 is full of homes that don't need a deep-clean every week. Biweekly is the sweet spot — enough cadence to keep up with kids, dogs, dust, and Friday nights, without paying for unnecessary visits.",
+    "metaTitle": "Biweekly House Cleaning in Pinecrest | Tidy",
+    "metaDescription": "Recurring biweekly cleaning in Pinecrest 33156. Same Pro every visit. Photo-verified. $50 off your first month. Cancel anytime.",
+    "faq": [
+      { "q": "How does biweekly cleaning work?", "a": "Pick a start date. We assign a vetted Pro to your address. They show up the same day every two weeks, do the full Tidy checklist, and submit before/after photos." },
+      { "q": "Will I get the same Pro every visit?", "a": "Yes. Same Pro, same route, every visit. They learn your home — pets, problem corners, what matters to you. Consistency is the point." },
+      { "q": "What if I need to skip a visit?", "a": "Skip in the app, no penalty. Your next visit picks up two weeks later. You're not locked in." }
+    ],
+    "internalLinks": [
+      { "label": "Weekly cleaning in Pinecrest", "url": "/weekly-house-cleaning-pinecrest" },
+      { "label": "Monthly cleaning in Pinecrest", "url": "/monthly-house-cleaning-pinecrest" },
+      { "label": "Lawn care in Pinecrest", "url": "/lawn-care-pinecrest" },
+      { "label": "House cleaning in Kendall", "url": "/house-cleaning-kendall" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  },
+  {
+    "slug": "monthly-house-cleaning-pinecrest",
+    "priority": "P1",
+    "keyword": "monthly house cleaning pinecrest",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": "Monthly",
+    "pageType": "frequency-service-location",
+    "headline": "monthly house cleaning in Pinecrest.",
+    "subheadline": "One reset, every month. Same Pro. Same checklist. Same standard.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning&plan=monthly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "One deep monthly reset",
+      "Same Pro on the same day",
+      "Photo-verified completion",
+      "Pause, skip, cancel — anytime",
+      "Bundle with lawn or detail and save 10%"
+    ],
+    "localRelevance": "Lower-traffic Pinecrest homes — small households, second homes, snowbirds, single professionals — don't need every-week cleaning. Monthly is a reset, not a routine.",
+    "whyTidyHere": "Plenty of Pinecrest residents only need one good clean a month. The rest of the time, the house just doesn't get that dirty. Monthly is honest pricing for that reality.",
+    "metaTitle": "Monthly House Cleaning in Pinecrest | Tidy",
+    "metaDescription": "Once-a-month deep cleaning in Pinecrest. Same Pro every visit. Photo-verified. $50 off first month. Pause anytime.",
+    "faq": [
+      { "q": "Is monthly cleaning enough for a family home?", "a": "Probably not — most family homes need biweekly. Monthly works best for one or two-person households, snowbird homes, or homes that don't get heavy daily use." },
+      { "q": "Can I switch from monthly to biweekly later?", "a": "Yes, anytime in the app. The switch takes effect on your next visit." },
+      { "q": "Does monthly cost more per visit?", "a": "Slightly. Less frequency = more accumulated mess per visit, so each clean takes longer. The per-visit price reflects that." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly cleaning in Pinecrest", "url": "/biweekly-house-cleaning-pinecrest" },
+      { "label": "Weekly cleaning in Pinecrest", "url": "/weekly-house-cleaning-pinecrest" },
+      { "label": "Monthly cleaning in Kendall", "url": "/monthly-house-cleaning-kendall" },
+      { "label": "Lawn care in Pinecrest", "url": "/lawn-care-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  },
+  {
+    "slug": "weekly-house-cleaning-pinecrest",
+    "priority": "P1",
+    "keyword": "weekly house cleaning pinecrest",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": "Weekly",
+    "pageType": "frequency-service-location",
+    "headline": "weekly house cleaning in Pinecrest.",
+    "subheadline": "Every seven days. The cleanest version of your home, kept that way.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning&plan=weekly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "Same time, same day, every week",
+      "Same Pro who knows your home",
+      "Photo-verified after every visit",
+      "Lowest per-visit price",
+      "Bundle with lawn or detail for 10% off everything"
+    ],
+    "localRelevance": "Heavy-traffic Pinecrest households — multiple kids, large dogs, frequent guests, home offices — need weekly cadence. Weekly keeps the house presentable Sunday through Saturday.",
+    "whyTidyHere": "When the house gets used hard, weekly is the only cadence that keeps up. Pinecrest homes with this kind of usage tend to be larger square footage, and weekly Pros learn the routine fast.",
+    "metaTitle": "Weekly House Cleaning in Pinecrest | Tidy",
+    "metaDescription": "Weekly recurring cleaning in Pinecrest 33156. Same Pro, same day, every week. $50 off first month. Cancel anytime.",
+    "faq": [
+      { "q": "Is weekly cleaning overkill?", "a": "It's right for full-time households with kids, pets, frequent guests, or work-from-home setups. If the house barely gets touched during the week, biweekly probably fits better." },
+      { "q": "Can I get a discount on weekly?", "a": "Weekly is already the lowest per-visit price tier. Bundle with lawn or detailing for an additional 10% off everything." },
+      { "q": "Same Pro every single week?", "a": "Yes. Tidy assigns one Pro to your address. They become the person who knows your home." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly cleaning in Pinecrest", "url": "/biweekly-house-cleaning-pinecrest" },
+      { "label": "Monthly cleaning in Pinecrest", "url": "/monthly-house-cleaning-pinecrest" },
+      { "label": "Weekly cleaning in Kendall", "url": "/weekly-house-cleaning-kendall" },
+      { "label": "Lawn care in Pinecrest", "url": "/lawn-care-pinecrest" },
+      { "label": "Car detailing in Pinecrest", "url": "/car-detailing-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" }
+    ]
+  },
+  {
+    "slug": "biweekly-house-cleaning-kendall",
+    "priority": "P1",
+    "keyword": "biweekly house cleaning kendall",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Kendall",
+    "zipCodes": ["33183", "33186"],
+    "frequency": "Biweekly",
+    "pageType": "frequency-service-location",
+    "headline": "biweekly cleaning in Kendall. handled.",
+    "subheadline": "Two weeks at a time. One Pro. Zero rebooking.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning&plan=biweekly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "Same Pro every two weeks",
+      "Photo-verified completion",
+      "No rebooking, no calls",
+      "Pause or skip anytime",
+      "Bundle with lawn or detail for 10% off"
+    ],
+    "localRelevance": "Kendall 33183 and 33186 cover a lot of family-sized homes. Biweekly fits the rhythm — a clean reset every other Saturday without dominating the week.",
+    "whyTidyHere": "Kendall families want predictable, low-friction service. Biweekly is the most popular cadence in the area for a reason: it keeps the house under control without becoming another standing meeting.",
+    "metaTitle": "Biweekly House Cleaning in Kendall | Tidy",
+    "metaDescription": "Recurring biweekly cleaning in Kendall 33183 + 33186. Same Pro every visit. Photo-verified. $50 off first month.",
+    "faq": [
+      { "q": "Do you serve all of Kendall?", "a": "Yes — Tidy operates in 33183 and 33186 ZIPs covering the core Kendall residential corridors." },
+      { "q": "How long does a biweekly visit take?", "a": "Depends on home size. Most three-bedroom Kendall homes book a 2.5–3 hour visit." },
+      { "q": "What if I'm not home during the visit?", "a": "Most Tidy customers aren't. Leave a code, lockbox, or app entry. Photo verification confirms the visit completed." }
+    ],
+    "internalLinks": [
+      { "label": "Weekly cleaning in Kendall", "url": "/weekly-house-cleaning-kendall" },
+      { "label": "Monthly cleaning in Kendall", "url": "/monthly-house-cleaning-kendall" },
+      { "label": "Biweekly cleaning in Pinecrest", "url": "/biweekly-house-cleaning-pinecrest" },
+      { "label": "Lawn care in Kendall", "url": "/lawn-care-kendall" },
+      { "label": "All Kendall services", "url": "/kendall" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  },
+  {
+    "slug": "monthly-house-cleaning-kendall",
+    "priority": "P1",
+    "keyword": "monthly house cleaning kendall",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Kendall",
+    "zipCodes": ["33183", "33186"],
+    "frequency": "Monthly",
+    "pageType": "frequency-service-location",
+    "headline": "monthly house cleaning in Kendall.",
+    "subheadline": "Once a month. Same Pro. Done well.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning&plan=monthly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "One full reset per month",
+      "Same Pro every visit",
+      "Photo-verified",
+      "Pause, skip, cancel anytime",
+      "Bundle to save 10%"
+    ],
+    "localRelevance": "Lighter-use Kendall homes — single professionals, couples without kids, condos, secondary residences — get more value from a monthly deep clean than from over-paying for biweekly.",
+    "whyTidyHere": "If your Kendall home doesn't see heavy daily traffic, monthly hits the right cost-to-clean ratio. The Pro takes longer per visit because they're handling more accumulated wear, but the math works out.",
+    "metaTitle": "Monthly House Cleaning in Kendall | Tidy",
+    "metaDescription": "Once-a-month cleaning in Kendall 33183 / 33186. Same Pro. Photo-verified. $50 off first month. Cancel anytime.",
+    "faq": [
+      { "q": "Is monthly enough?", "a": "For one or two-person households, condos, or homes that don't see heavy daily use — yes. For families with kids and pets, biweekly usually fits better." },
+      { "q": "Can I add a one-time deep clean in between?", "a": "Yes. Add an extra visit anytime in the app, billed à la carte." },
+      { "q": "Same Pro across months?", "a": "Yes. Same person, same address, same routine." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly cleaning in Kendall", "url": "/biweekly-house-cleaning-kendall" },
+      { "label": "Weekly cleaning in Kendall", "url": "/weekly-house-cleaning-kendall" },
+      { "label": "Monthly cleaning in Pinecrest", "url": "/monthly-house-cleaning-pinecrest" },
+      { "label": "Lawn care in Kendall", "url": "/lawn-care-kendall" },
+      { "label": "All Kendall services", "url": "/kendall" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  },
+  {
+    "slug": "monthly-lawn-care-pinecrest",
+    "priority": "P1",
+    "keyword": "monthly lawn care pinecrest",
+    "service": "Lawn Care",
+    "serviceCategory": "lawn",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": "Monthly",
+    "pageType": "frequency-service-location",
+    "headline": "monthly lawn care in Pinecrest.",
+    "subheadline": "Mow, edge, blow. Same crew. Same yard. Every month.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=lawn&plan=monthly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#lawn",
+    "benefits": [
+      "Same Pro who learns your yard",
+      "Mow, edge, blow standard on every visit",
+      "Photos confirm the visit",
+      "Pause, skip, cancel anytime",
+      "Add palm-frond trim or hedge work à la carte"
+    ],
+    "localRelevance": "Pinecrest yards are bigger than Miami average — lots of mature shade, palms, mulch beds. Monthly works for slow-grow seasons and well-shaded properties.",
+    "whyTidyHere": "Many Pinecrest properties have grass that just doesn't grow fast enough to justify weekly. Monthly with edges and detail work keeps the property sharp without overpaying.",
+    "metaTitle": "Monthly Lawn Care in Pinecrest | Tidy",
+    "metaDescription": "Monthly mowing, edging, and clean-up in Pinecrest 33156. Same crew every visit. $50 off your first month.",
+    "faq": [
+      { "q": "Is monthly enough during the rainy season?", "a": "Usually not — grass grows fast May through October. Most Pinecrest properties switch to biweekly during summer months." },
+      { "q": "Do you handle palm-frond trimming?", "a": "Yes — add it as needed. We handle ground-accessible palms under 15 ft. Tall palms require a separate specialty service." },
+      { "q": "Same crew every visit?", "a": "Yes. Once you're matched to a Pro, they own the route. Consistency is the whole point." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly lawn in Pinecrest", "url": "/biweekly-lawn-care-pinecrest" },
+      { "label": "Monthly lawn in Kendall", "url": "/monthly-lawn-care-kendall" },
+      { "label": "House cleaning in Pinecrest", "url": "/house-cleaning-pinecrest" },
+      { "label": "Car detailing in Pinecrest", "url": "/car-detailing-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "Lawn care plans", "url": "/lawn-care" }
+    ]
+  },
+  {
+    "slug": "biweekly-lawn-care-pinecrest",
+    "priority": "P1",
+    "keyword": "biweekly lawn care pinecrest",
+    "service": "Lawn Care",
+    "serviceCategory": "lawn",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": "Biweekly",
+    "pageType": "frequency-service-location",
+    "headline": "biweekly lawn care in Pinecrest.",
+    "subheadline": "Two weeks. Sharp lines. Same Pro every visit.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=lawn&plan=biweekly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#lawn",
+    "benefits": [
+      "Mow, edge, blow every two weeks",
+      "Same Pro every visit",
+      "Photos after each cut",
+      "Add palm or hedge work à la carte",
+      "Bundle with cleaning or detail for 10% off"
+    ],
+    "localRelevance": "Pinecrest's growing season is long. Biweekly keeps lawns from getting overgrown without paying for weekly visits the grass doesn't justify.",
+    "whyTidyHere": "Most Pinecrest lawns thrive on biweekly. The cadence respects the grass's actual growth pattern — frequent enough to stay sharp, not so frequent that you're paying for a Pro to look at a yard that didn't move.",
+    "metaTitle": "Biweekly Lawn Care in Pinecrest | Tidy",
+    "metaDescription": "Biweekly lawn service in Pinecrest 33156. Mow, edge, blow. Same Pro. $50 off first month. Pause anytime.",
+    "faq": [
+      { "q": "What's included in biweekly?", "a": "Mow, edge, blow standard. Hedges and palms are add-ons." },
+      { "q": "What if it rains on my visit day?", "a": "We reschedule to the next dry day, no charge. You stay on cadence." },
+      { "q": "Same Pro?", "a": "Yes. Same crew, same yard, same route. They learn your sprinkler zones and mulch beds." }
+    ],
+    "internalLinks": [
+      { "label": "Monthly lawn in Pinecrest", "url": "/monthly-lawn-care-pinecrest" },
+      { "label": "Biweekly lawn in Kendall", "url": "/biweekly-lawn-care-kendall" },
+      { "label": "House cleaning in Pinecrest", "url": "/house-cleaning-pinecrest" },
+      { "label": "Car detailing in Pinecrest", "url": "/car-detailing-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "Lawn care plans", "url": "/lawn-care" }
+    ]
+  },
+  {
+    "slug": "monthly-lawn-care-kendall",
+    "priority": "P1",
+    "keyword": "monthly lawn care kendall",
+    "service": "Lawn Care",
+    "serviceCategory": "lawn",
+    "location": "Kendall",
+    "zipCodes": ["33183", "33186"],
+    "frequency": "Monthly",
+    "pageType": "frequency-service-location",
+    "headline": "monthly lawn care in Kendall.",
+    "subheadline": "One visit a month. Mow, edge, blow. Same crew.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=lawn&plan=monthly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#lawn",
+    "benefits": [
+      "Same Pro every month",
+      "Mow, edge, blow standard",
+      "Photos confirm completion",
+      "Pause anytime",
+      "Bundle for 10% off"
+    ],
+    "localRelevance": "Smaller Kendall lots and townhouses don't need biweekly cuts. Monthly with crisp edges keeps the property looking maintained.",
+    "whyTidyHere": "Kendall's ZIP codes (33183, 33186) include plenty of compact lots and condo-attached yards. Monthly works for these properties — anything more frequent is overkill.",
+    "metaTitle": "Monthly Lawn Care in Kendall | Tidy",
+    "metaDescription": "Monthly lawn service in Kendall 33183 / 33186. Mow, edge, blow. Same crew. $50 off first month.",
+    "faq": [
+      { "q": "Will monthly keep up during summer?", "a": "On smaller Kendall lots — usually yes. Larger lawns may need to switch to biweekly during peak growing months (June–September)." },
+      { "q": "Do you handle palm trees?", "a": "Yes — palm-frond trim available as an add-on, ground-accessible palms only." },
+      { "q": "Can I cancel after one visit?", "a": "Yes. Subscription, not contract. Cancel in the app anytime." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly lawn in Kendall", "url": "/biweekly-lawn-care-kendall" },
+      { "label": "Monthly lawn in Pinecrest", "url": "/monthly-lawn-care-pinecrest" },
+      { "label": "House cleaning in Kendall", "url": "/house-cleaning-kendall" },
+      { "label": "Car detailing in Kendall", "url": "/car-detailing-kendall" },
+      { "label": "All Kendall services", "url": "/kendall" },
+      { "label": "Lawn care plans", "url": "/lawn-care" }
+    ]
+  },
+  {
+    "slug": "monthly-car-detailing-pinecrest",
+    "priority": "P1",
+    "keyword": "monthly car detailing pinecrest",
+    "service": "Car Detailing",
+    "serviceCategory": "detail",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": "Monthly",
+    "pageType": "frequency-service-location",
+    "headline": "monthly car detailing in Pinecrest. mobile.",
+    "subheadline": "Your driveway. Once a month. Showroom-clean inside and out.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=detail&plan=monthly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#detail",
+    "benefits": [
+      "We come to your driveway",
+      "Same detailer every visit",
+      "Wash, wax, interior detail standard",
+      "Water-reclamation compliant",
+      "Bundle with cleaning or lawn for 10% off"
+    ],
+    "localRelevance": "Pinecrest commutes are long. Cars get used hard. A monthly detail keeps the interior livable and the exterior protected from sun and salt without you driving anywhere.",
+    "whyTidyHere": "Most Pinecrest residents have multiple vehicles. Monthly mobile detail at home beats waiting at a wash, and the Pro brings everything — water reclamation included to comply with Miami-Dade ordinance.",
+    "metaTitle": "Monthly Car Detailing in Pinecrest | Tidy",
+    "metaDescription": "Mobile car detailing at your Pinecrest home, monthly. Wash, wax, interior. Same detailer. $50 off first month.",
+    "faq": [
+      { "q": "Do I need to be home?", "a": "No. Leave the car keys, code, or app entry. The detailer photographs the start and finish." },
+      { "q": "Multiple cars?", "a": "Yes. Add additional vehicles to your plan in the app — each car at the bundled monthly rate." },
+      { "q": "What about heavy interior work — pet hair, kid spills?", "a": "Standard monthly detail covers normal use. Heavy interior restoration is an add-on." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly detailing in Pinecrest", "url": "/biweekly-car-detailing-pinecrest" },
+      { "label": "Monthly detailing in Kendall", "url": "/monthly-car-detailing-kendall" },
+      { "label": "House cleaning in Pinecrest", "url": "/house-cleaning-pinecrest" },
+      { "label": "Lawn care in Pinecrest", "url": "/lawn-care-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "Car detailing plans", "url": "/car-detailing" }
+    ]
+  },
+  {
+    "slug": "monthly-car-detailing-kendall",
+    "priority": "P1",
+    "keyword": "monthly car detailing kendall",
+    "service": "Car Detailing",
+    "serviceCategory": "detail",
+    "location": "Kendall",
+    "zipCodes": ["33183", "33186"],
+    "frequency": "Monthly",
+    "pageType": "frequency-service-location",
+    "headline": "monthly car detailing in Kendall. mobile.",
+    "subheadline": "We come to your address. Wash, wax, interior. Once a month, every month.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=detail&plan=monthly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#detail",
+    "benefits": [
+      "Mobile — your driveway, your time",
+      "Same detailer every visit",
+      "Wash, wax, full interior detail",
+      "Water-reclamation compliant",
+      "Bundle and save 10% across services"
+    ],
+    "localRelevance": "Kendall traffic plus heat plus rain plus pollen = cars that need consistent care. Monthly mobile detail keeps the car looking new without a single trip to a car wash.",
+    "whyTidyHere": "Townhouse and condo residents in Kendall often can't easily wash a car at home. Mobile detail solves that. The detailer brings water, reclaim system, and supplies — you don't lift a finger.",
+    "metaTitle": "Monthly Car Detailing in Kendall | Tidy",
+    "metaDescription": "Mobile detailing at your Kendall home, monthly. Wash, wax, interior. Same Pro. $50 off first month.",
+    "faq": [
+      { "q": "What if my HOA bans car-washing in driveways?", "a": "Tidy detailers carry water-reclamation systems that comply with Miami-Dade ordinance and most HOA rules. Tell us your HOA at signup if there are specific restrictions." },
+      { "q": "Can I add my second car?", "a": "Yes. Extra vehicles are added at the same per-car rate." },
+      { "q": "Same detailer every month?", "a": "Yes. Once you're matched, that detailer owns your route." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly detailing in Kendall", "url": "/biweekly-car-detailing-kendall" },
+      { "label": "Monthly detailing in Pinecrest", "url": "/monthly-car-detailing-pinecrest" },
+      { "label": "House cleaning in Kendall", "url": "/house-cleaning-kendall" },
+      { "label": "Lawn care in Kendall", "url": "/lawn-care-kendall" },
+      { "label": "All Kendall services", "url": "/kendall" },
+      { "label": "Car detailing plans", "url": "/car-detailing" }
+    ]
+  },
+  {
+    "slug": "house-cleaning-pinecrest",
+    "priority": "P2",
+    "keyword": "house cleaning pinecrest",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "house cleaning in Pinecrest.",
+    "subheadline": "One subscription. Same Pro. Pick your cadence.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "Weekly, biweekly, or monthly",
+      "Same Pro every visit",
+      "Photo-verified",
+      "Pause, skip, cancel anytime",
+      "Bundle with lawn or detail for 10% off"
+    ],
+    "localRelevance": "Pinecrest 33156 households range from compact condos to large family homes. Tidy matches the cadence to the home, not the other way around.",
+    "whyTidyHere": "Pinecrest is a high-trust market. Residents want consistency, professionalism, and the same Pro showing up every time. That's how Tidy is built.",
+    "metaTitle": "House Cleaning in Pinecrest | Tidy",
+    "metaDescription": "Subscription house cleaning in Pinecrest 33156. Weekly, biweekly, or monthly. Same Pro. $50 off first month.",
+    "faq": [
+      { "q": "Which cadence is right for me?", "a": "Heavy daily use: weekly. Average family home: biweekly. Light use, condo, snowbird: monthly. We'll help you pick during signup." },
+      { "q": "What's included?", "a": "Kitchen, bathrooms, dusting, vacuum, mop, trash. Same checklist every visit. Add-ons à la carte." },
+      { "q": "Cancel policy?", "a": "Anytime. No fees. Subscription, not contract." }
+    ],
+    "internalLinks": [
+      { "label": "Weekly cleaning in Pinecrest", "url": "/weekly-house-cleaning-pinecrest" },
+      { "label": "Biweekly cleaning in Pinecrest", "url": "/biweekly-house-cleaning-pinecrest" },
+      { "label": "Monthly cleaning in Pinecrest", "url": "/monthly-house-cleaning-pinecrest" },
+      { "label": "Lawn care in Pinecrest", "url": "/lawn-care-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  },
+  {
+    "slug": "house-cleaning-kendall",
+    "priority": "P2",
+    "keyword": "house cleaning kendall",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Kendall",
+    "zipCodes": ["33183", "33186"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "house cleaning in Kendall.",
+    "subheadline": "Subscription cleaning. Same Pro. Pick your cadence.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "Weekly, biweekly, or monthly",
+      "Same vetted Pro every visit",
+      "Photo-verified completion",
+      "Pause anytime",
+      "Bundle with lawn or detail and save"
+    ],
+    "localRelevance": "Kendall covers ZIPs 33183 and 33186 — single-family homes, townhouses, condos. Tidy matches each home with the right Pro and cadence.",
+    "whyTidyHere": "Kendall families want predictable, low-friction cleaning. Tidy is built for that — subscription, not booking-by-booking; same Pro, not a rotating roster.",
+    "metaTitle": "House Cleaning in Kendall | Tidy",
+    "metaDescription": "Subscription cleaning in Kendall 33183 / 33186. Weekly, biweekly, monthly. Same Pro. $50 off first month.",
+    "faq": [
+      { "q": "Do you serve all of Kendall?", "a": "Yes — primarily 33183 and 33186 ZIPs covering core residential Kendall." },
+      { "q": "How quickly can you start?", "a": "First cleans are usually scheduled within 5–10 days of signup, depending on Pro availability in your ZIP." },
+      { "q": "What if my Pro is sick?", "a": "We assign a backup from the same area. After they recover, your regular Pro returns." }
+    ],
+    "internalLinks": [
+      { "label": "Weekly cleaning in Kendall", "url": "/weekly-house-cleaning-kendall" },
+      { "label": "Biweekly cleaning in Kendall", "url": "/biweekly-house-cleaning-kendall" },
+      { "label": "Monthly cleaning in Kendall", "url": "/monthly-house-cleaning-kendall" },
+      { "label": "House cleaning in Pinecrest", "url": "/house-cleaning-pinecrest" },
+      { "label": "All Kendall services", "url": "/kendall" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  },
+  {
+    "slug": "house-cleaning-palmetto-bay",
+    "priority": "P2",
+    "keyword": "house cleaning palmetto bay",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Palmetto Bay",
+    "zipCodes": ["33157"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "house cleaning in Palmetto Bay.",
+    "subheadline": "Subscription cleaning. Same Pro. Pick your cadence.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "Weekly, biweekly, or monthly",
+      "Same Pro who learns your home",
+      "Photo-verified",
+      "Pause, skip, cancel anytime",
+      "Bundle and save 10%"
+    ],
+    "localRelevance": "Palmetto Bay 33157 is family-heavy, with larger lots and family-sized homes. Most Palmetto Bay customers settle on biweekly as the right cadence.",
+    "whyTidyHere": "Palmetto Bay homes tend to need real, thorough cleaning — not surface work. Tidy's checklist is built for that, and the same Pro every visit means standards stay high.",
+    "metaTitle": "House Cleaning in Palmetto Bay | Tidy",
+    "metaDescription": "Subscription cleaning in Palmetto Bay 33157. Weekly, biweekly, monthly. Same Pro every visit. $50 off first month.",
+    "faq": [
+      { "q": "Are you new to Palmetto Bay?", "a": "Tidy launches in Palmetto Bay alongside our wider South Miami service area. Pros are vetted and operating from day one." },
+      { "q": "Average visit time for a Palmetto Bay home?", "a": "Most 4-bedroom Palmetto Bay homes book a 3–4 hour first visit, with shorter recurring visits as the Pro learns the home." },
+      { "q": "How do bundles work?", "a": "Add lawn or detail to your subscription and get 10% off everything, billed monthly." }
+    ],
+    "internalLinks": [
+      { "label": "Lawn care in Palmetto Bay", "url": "/lawn-care-palmetto-bay" },
+      { "label": "Car detailing in Palmetto Bay", "url": "/car-detailing-palmetto-bay" },
+      { "label": "House cleaning in Pinecrest", "url": "/house-cleaning-pinecrest" },
+      { "label": "House cleaning in Kendall", "url": "/house-cleaning-kendall" },
+      { "label": "All Palmetto Bay services", "url": "/palmetto-bay" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  },
+  {
+    "slug": "lawn-care-pinecrest",
+    "priority": "P2",
+    "keyword": "lawn care pinecrest",
+    "service": "Lawn Care",
+    "serviceCategory": "lawn",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "lawn care in Pinecrest.",
+    "subheadline": "Subscription lawn service. Same crew. Pick your cadence.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=lawn",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#lawn",
+    "benefits": [
+      "Mow, edge, blow standard",
+      "Same Pro every visit",
+      "Photos confirm completion",
+      "Add palm or hedge work à la carte",
+      "Bundle for 10% off"
+    ],
+    "localRelevance": "Pinecrest properties often have mature landscaping — palms, mulch beds, shaped hedges. Tidy lawn Pros learn each yard's quirks, so detail work stays consistent.",
+    "whyTidyHere": "Pinecrest residents tend to care more about lawn detail than the average Miami household. Crisp lines, neat edges, no missed spots — that's the standard, and the same crew every visit makes it sustainable.",
+    "metaTitle": "Lawn Care in Pinecrest | Tidy",
+    "metaDescription": "Subscription lawn service in Pinecrest 33156. Mow, edge, blow. Same crew every visit. $50 off first month.",
+    "faq": [
+      { "q": "What cadence works for Pinecrest?", "a": "Most properties: biweekly during summer, monthly during winter. We help you pick at signup." },
+      { "q": "Do you handle palm trees?", "a": "Ground-accessible palms under 15 ft, yes. Tall palm work requires a specialty crew." },
+      { "q": "Are you licensed and insured?", "a": "Yes. Every Tidy Pro carries general liability insurance covering property damage during service." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly lawn in Pinecrest", "url": "/biweekly-lawn-care-pinecrest" },
+      { "label": "Monthly lawn in Pinecrest", "url": "/monthly-lawn-care-pinecrest" },
+      { "label": "Lawn care in Kendall", "url": "/lawn-care-kendall" },
+      { "label": "House cleaning in Pinecrest", "url": "/house-cleaning-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "Lawn care plans", "url": "/lawn-care" }
+    ]
+  },
+  {
+    "slug": "lawn-care-kendall",
+    "priority": "P2",
+    "keyword": "lawn care kendall",
+    "service": "Lawn Care",
+    "serviceCategory": "lawn",
+    "location": "Kendall",
+    "zipCodes": ["33183", "33186"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "lawn care in Kendall.",
+    "subheadline": "Subscription mowing, edging, and clean-up. Same Pro every visit.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=lawn",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#lawn",
+    "benefits": [
+      "Mow, edge, blow on every visit",
+      "Same crew, same yard",
+      "Photo-verified",
+      "Pause anytime",
+      "Bundle to save 10%"
+    ],
+    "localRelevance": "Kendall ZIP codes 33183 and 33186 cover compact lots, townhouse yards, and standard suburban properties. Most do well on biweekly during the growing season.",
+    "whyTidyHere": "Predictable cadence + same crew + photo verification = a lawn that always looks done, without anyone managing the relationship every week.",
+    "metaTitle": "Lawn Care in Kendall | Tidy",
+    "metaDescription": "Subscription lawn care in Kendall 33183 / 33186. Same Pro every visit. Mow, edge, blow. $50 off first month.",
+    "faq": [
+      { "q": "How long is each visit?", "a": "Standard suburban Kendall lots: 30–45 min including edges and blow. Larger properties take longer." },
+      { "q": "What if it rains?", "a": "We reschedule to the next dry day at no charge. You stay on cadence." },
+      { "q": "Are you bonded?", "a": "Yes. Pros carry general liability and property-damage coverage." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly lawn in Kendall", "url": "/biweekly-lawn-care-kendall" },
+      { "label": "Monthly lawn in Kendall", "url": "/monthly-lawn-care-kendall" },
+      { "label": "Lawn care in Pinecrest", "url": "/lawn-care-pinecrest" },
+      { "label": "House cleaning in Kendall", "url": "/house-cleaning-kendall" },
+      { "label": "All Kendall services", "url": "/kendall" },
+      { "label": "Lawn care plans", "url": "/lawn-care" }
+    ]
+  },
+  {
+    "slug": "lawn-care-palmetto-bay",
+    "priority": "P2",
+    "keyword": "lawn care palmetto bay",
+    "service": "Lawn Care",
+    "serviceCategory": "lawn",
+    "location": "Palmetto Bay",
+    "zipCodes": ["33157"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "lawn care in Palmetto Bay.",
+    "subheadline": "Subscription mowing and detail work. Same crew every visit.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=lawn",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#lawn",
+    "benefits": [
+      "Mow, edge, blow standard",
+      "Same Pro every visit",
+      "Photo-verified",
+      "Add palms or hedges à la carte",
+      "Bundle for 10% off"
+    ],
+    "localRelevance": "Palmetto Bay 33157 has larger lots than most South Miami areas. Detail work — edges, mulch beds, palm fronds — matters more here than in tighter ZIPs.",
+    "whyTidyHere": "Bigger Palmetto Bay yards reward consistency. Same Pro every visit means the lawn improves month over month, not just gets maintained.",
+    "metaTitle": "Lawn Care in Palmetto Bay | Tidy",
+    "metaDescription": "Subscription lawn service in Palmetto Bay 33157. Same Pro. Mow, edge, blow. $50 off first month.",
+    "faq": [
+      { "q": "Do you handle bigger Palmetto Bay properties?", "a": "Yes. Pricing scales with lot size. We quote during signup once you enter your address." },
+      { "q": "Palm fronds — included?", "a": "Standard biweekly/monthly visits include mow, edge, and blow. Palm-frond trim is an add-on per your plan." },
+      { "q": "Cancel anytime?", "a": "Yes — subscription, not contract. Cancel in the app." }
+    ],
+    "internalLinks": [
+      { "label": "House cleaning in Palmetto Bay", "url": "/house-cleaning-palmetto-bay" },
+      { "label": "Car detailing in Palmetto Bay", "url": "/car-detailing-palmetto-bay" },
+      { "label": "Lawn care in Pinecrest", "url": "/lawn-care-pinecrest" },
+      { "label": "Lawn care in Kendall", "url": "/lawn-care-kendall" },
+      { "label": "All Palmetto Bay services", "url": "/palmetto-bay" },
+      { "label": "Lawn care plans", "url": "/lawn-care" }
+    ]
+  },
+  {
+    "slug": "car-detailing-pinecrest",
+    "priority": "P2",
+    "keyword": "car detailing pinecrest",
+    "service": "Car Detailing",
+    "serviceCategory": "detail",
+    "location": "Pinecrest",
+    "zipCodes": ["33156"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "mobile car detailing in Pinecrest.",
+    "subheadline": "We come to you. Subscription detail. Pick your cadence.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=detail",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#detail",
+    "benefits": [
+      "Mobile — your Pinecrest driveway",
+      "Wash, wax, full interior",
+      "Same detailer every visit",
+      "Water-reclamation compliant",
+      "Bundle for 10% off"
+    ],
+    "localRelevance": "Pinecrest residents drive a lot — and care how their cars look. Mobile detail at the house beats waiting at any Miami car wash.",
+    "whyTidyHere": "Most Pinecrest households have multiple vehicles and multi-car driveways. The detailer brings water and reclaim equipment so you don't manage the logistics or violate any Miami-Dade water ordinance.",
+    "metaTitle": "Mobile Car Detailing in Pinecrest | Tidy",
+    "metaDescription": "Mobile detailing at your Pinecrest home. Wash, wax, interior. Same detailer. $50 off first month. Pause anytime.",
+    "faq": [
+      { "q": "What's included in standard detail?", "a": "Exterior wash + spray wax. Interior vacuum, wipe-down, dashboard, windows. Tires + door jambs." },
+      { "q": "Multiple cars at the same address?", "a": "Yes. Add each vehicle to your plan — same per-car bundled rate." },
+      { "q": "Do you do paint correction or ceramic?", "a": "Not as part of subscription. Those are one-time specialty services we'll quote separately on request." }
+    ],
+    "internalLinks": [
+      { "label": "Monthly detailing in Pinecrest", "url": "/monthly-car-detailing-pinecrest" },
+      { "label": "Biweekly detailing in Pinecrest", "url": "/biweekly-car-detailing-pinecrest" },
+      { "label": "Car detailing in Kendall", "url": "/car-detailing-kendall" },
+      { "label": "House cleaning in Pinecrest", "url": "/house-cleaning-pinecrest" },
+      { "label": "All Pinecrest services", "url": "/pinecrest" },
+      { "label": "Car detailing plans", "url": "/car-detailing" }
+    ]
+  },
+  {
+    "slug": "car-detailing-kendall",
+    "priority": "P2",
+    "keyword": "car detailing kendall",
+    "service": "Car Detailing",
+    "serviceCategory": "detail",
+    "location": "Kendall",
+    "zipCodes": ["33183", "33186"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "mobile car detailing in Kendall.",
+    "subheadline": "We come to your driveway. Subscription detail. Same detailer.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=detail",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#detail",
+    "benefits": [
+      "Mobile service in 33183 + 33186",
+      "Same detailer every visit",
+      "Wash, wax, interior detail",
+      "Water-reclamation compliant",
+      "Bundle and save 10%"
+    ],
+    "localRelevance": "Kendall residents — especially townhouse and condo owners — often can't run a hose at home. Mobile detail brings the water and the equipment to you.",
+    "whyTidyHere": "Predictable, scheduled detail at your address. Same Pro means the car stays in known condition, with consistent product and process every time.",
+    "metaTitle": "Mobile Car Detailing in Kendall | Tidy",
+    "metaDescription": "Mobile detailing in Kendall 33183 / 33186. Wash, wax, interior. Same detailer. $50 off first month.",
+    "faq": [
+      { "q": "Is HOA approval needed?", "a": "Tidy detailers carry water-reclamation systems compliant with most HOAs. Tell us your community at signup if there are restrictions." },
+      { "q": "Can the detailer access my driveway during work hours?", "a": "Yes — most appointments are scheduled when residents are at work. The detailer photographs start and finish." },
+      { "q": "Cancel anytime?", "a": "Yes. Subscription, not contract." }
+    ],
+    "internalLinks": [
+      { "label": "Monthly detailing in Kendall", "url": "/monthly-car-detailing-kendall" },
+      { "label": "Biweekly detailing in Kendall", "url": "/biweekly-car-detailing-kendall" },
+      { "label": "Car detailing in Pinecrest", "url": "/car-detailing-pinecrest" },
+      { "label": "House cleaning in Kendall", "url": "/house-cleaning-kendall" },
+      { "label": "All Kendall services", "url": "/kendall" },
+      { "label": "Car detailing plans", "url": "/car-detailing" }
+    ]
+  },
+  {
+    "slug": "car-detailing-palmetto-bay",
+    "priority": "P2",
+    "keyword": "car detailing palmetto bay",
+    "service": "Car Detailing",
+    "serviceCategory": "detail",
+    "location": "Palmetto Bay",
+    "zipCodes": ["33157"],
+    "frequency": null,
+    "pageType": "service-location",
+    "headline": "mobile car detailing in Palmetto Bay.",
+    "subheadline": "At your driveway. Subscription detail. Same detailer every visit.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=detail",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#detail",
+    "benefits": [
+      "Mobile service in 33157",
+      "Wash, wax, full interior",
+      "Same detailer every visit",
+      "Water-reclamation system included",
+      "Bundle for 10% off"
+    ],
+    "localRelevance": "Palmetto Bay residents tend to have larger driveways and multiple cars. Mobile detail at the house keeps the whole fleet looking presentable.",
+    "whyTidyHere": "The same detailer learns your cars — paint type, problem corners, interior quirks. Subscription means the work stays consistent, and you stop chasing one-off appointments.",
+    "metaTitle": "Mobile Car Detailing in Palmetto Bay | Tidy",
+    "metaDescription": "Mobile detailing at your Palmetto Bay home. Wash, wax, interior. Same detailer. $50 off first month.",
+    "faq": [
+      { "q": "Multiple vehicles?", "a": "Yes. Per-car rate with bundle discount." },
+      { "q": "How long does a detail take?", "a": "Standard sedan: 90 min. SUV: 2 hours. Specialty / interior-heavy work: longer, billed accordingly." },
+      { "q": "Cancel anytime?", "a": "Yes — no contract, just a subscription you can pause or end in the app." }
+    ],
+    "internalLinks": [
+      { "label": "House cleaning in Palmetto Bay", "url": "/house-cleaning-palmetto-bay" },
+      { "label": "Lawn care in Palmetto Bay", "url": "/lawn-care-palmetto-bay" },
+      { "label": "Car detailing in Pinecrest", "url": "/car-detailing-pinecrest" },
+      { "label": "Car detailing in Kendall", "url": "/car-detailing-kendall" },
+      { "label": "All Palmetto Bay services", "url": "/palmetto-bay" },
+      { "label": "Car detailing plans", "url": "/car-detailing" }
+    ]
+  },
+  {
+    "slug": "monthly-house-cleaning-palmetto-bay",
+    "priority": "P2",
+    "keyword": "monthly house cleaning palmetto bay",
+    "service": "House Cleaning",
+    "serviceCategory": "cleaning",
+    "location": "Palmetto Bay",
+    "zipCodes": ["33157"],
+    "frequency": "Monthly",
+    "pageType": "frequency-service-location",
+    "headline": "monthly house cleaning in Palmetto Bay.",
+    "subheadline": "One reset, every month. Same Pro who knows your home.",
+    "primaryCTA": "Get $50 Off",
+    "primaryCTAUrl": "/signup?promo=NEW50&service=cleaning&plan=monthly",
+    "secondaryCTA": "See Plans",
+    "secondaryCTAUrl": "/services#cleaning",
+    "benefits": [
+      "One full reset per month",
+      "Same Pro every visit",
+      "Photo-verified",
+      "Pause anytime",
+      "Bundle to save 10%"
+    ],
+    "localRelevance": "Palmetto Bay 33157 has plenty of larger homes that don't need every-week cleaning. Monthly is the right cadence for couples without kids, snowbirds, and second homes.",
+    "whyTidyHere": "Monthly only works when the Pro takes their time and goes deep. Tidy's checklist is built for that — one full reset, not a quick surface clean.",
+    "metaTitle": "Monthly House Cleaning in Palmetto Bay | Tidy",
+    "metaDescription": "Monthly cleaning in Palmetto Bay 33157. Same Pro. Photo-verified. $50 off first month. Cancel anytime.",
+    "faq": [
+      { "q": "Is monthly enough for a 4-bedroom home?", "a": "Honestly — only if the home doesn't see heavy daily use. Bigger family homes usually do better on biweekly." },
+      { "q": "Can I add an extra one-time visit?", "a": "Yes. Add a one-time deep clean anytime in the app." },
+      { "q": "Same Pro across visits?", "a": "Yes. Same Pro, same address, same checklist." }
+    ],
+    "internalLinks": [
+      { "label": "Biweekly cleaning in Palmetto Bay", "url": "/biweekly-house-cleaning-palmetto-bay" },
+      { "label": "House cleaning in Palmetto Bay", "url": "/house-cleaning-palmetto-bay" },
+      { "label": "Monthly cleaning in Pinecrest", "url": "/monthly-house-cleaning-pinecrest" },
+      { "label": "Lawn care in Palmetto Bay", "url": "/lawn-care-palmetto-bay" },
+      { "label": "All Palmetto Bay services", "url": "/palmetto-bay" },
+      { "label": "House cleaning plans", "url": "/house-cleaning" }
+    ]
+  }
+]
