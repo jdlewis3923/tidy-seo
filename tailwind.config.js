@@ -17,7 +17,7 @@ module.exports = {
         light: '#F1F5F9'
       },
       fontFamily: {
-        sans: ['Segoe UI', '-apple-system', 'BlinkMacSystemFont', 'Helvetica', 'sans-serif']
+        sans: ['var(--font-inter)', 'Segoe UI', '-apple-system', 'BlinkMacSystemFont', 'Helvetica', 'sans-serif']
       }
     }
   },
